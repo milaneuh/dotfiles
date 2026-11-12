@@ -154,6 +154,9 @@ M.setup = function()
 	-- Miscallenous
 	vim.keymap.set("n", "<leader>F", winutils.toggle_quickfix_list, { desc = "Toggle quickfix list" })
 	vim.keymap.set("n", "<leader>L", winutils.toggle_location_list, { desc = "Toggle location list" })
+	vim.keymap.set("n", "<leader>w", function()
+		vim.wo.wrap = not vim.wo.wrap
+	end, { noremap = true, silent = true, desc = "Toggle word wrap" })
 
 	-- Search
 	vim.keymap.set("n", "<leader>/", ":noh<CR>", { noremap = true, silent = true, desc = "Clear search highlight" })
