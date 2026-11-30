@@ -44,6 +44,9 @@ M.setup = function()
 	vim.pack.add({
 		-- AI
 		gh("coder/claudecode.nvim"),
+		gh("MunifTanjim/nui.nvim"),
+		gh("esmuellert/codediff.nvim"),
+		{ src = gh("georgeguimaraes/review.nvim"), version = vim.version.range("*") },
 
 		-- AST
 		{ src = gh("nvim-treesitter/nvim-treesitter"), version = "main" },

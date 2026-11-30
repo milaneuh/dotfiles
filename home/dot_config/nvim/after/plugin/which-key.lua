@@ -13,6 +13,7 @@ wk.add({
 	{ "<leader>i", group = "ai" },
 	{ "<leader>l", group = "lsp" },
 	{ "<leader>p", group = "project" },
+	{ "<leader>r", group = "review" },
 	{ "<leader>t", group = "tmux" },
 	{ "<leader>v", group = "vim" },
 	{ "<leader>y", group = "yank" },
