@@ -1,0 +1,3 @@
+# Machine-local git config, not managed by chezmoi (created once, never overwritten).
+# Git reads it after ~/.config/git/config, so everything here wins, and
+# `git config --global` writes here: work identity, credential helpers, URL rewrites.

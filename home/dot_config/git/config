@@ -19,6 +19,3 @@
 [user]
 	name = milaneuh
 	email = milanrgmnt@gmail.com
-
-[include]
-    path = ~/.gitconfig.local
